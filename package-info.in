@@ -1,0 +1,19 @@
+(viper
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "VI emulation support."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (viper-cmd viper-ex viper-init viper-keym viper-macs viper-mous viper-util viper)
+   requires (REQUIRES)
+   type regular
+))
